@@ -24,28 +24,40 @@ for it instead.
 
 - macOS 14 (Sonoma) or later
 - An Android phone and a USB cable that supports data
-- To build: Xcode 15.3 or later, or its command line tools (Swift 5.10+)
+- To build from source: Xcode 15.3 or later, or its command line tools (Swift 5.10+)
 
 ## Install
 
-Clone or download this repository, then run this from its folder:
+### Download
+
+**[Download the latest release](https://github.com/XploitWizer/x-droid/releases/latest)** (Macs with
+Apple silicon; on an Intel Mac, build from source)
+
+1. Under **Assets**, download the `XDroid-…-arm64.zip` file and unzip it.
+2. Move XDroid to your Applications folder and open it.
+3. macOS blocks it the first time because the app isn't notarized by Apple. Go to
+   **System Settings → Privacy & Security** and click **Open Anyway**.
+
+USB debugging mode needs `adb` installed on your Mac. File transfer mode needs nothing extra.
+
+### Build from source
+
+Clone this repository and run the build script:
 
 ```sh
+git clone https://github.com/XploitWizer/x-droid.git
+cd x-droid
 ./scripts/build-app.sh --install
 ```
 
-This builds the app, copies it to `~/Applications`, registers the Finder service and opens XDroid.
-It replaces any copy already there. To build `build/XDroid.app` without installing it, leave out
-`--install`.
-
-The app is built for your Mac's own processor type and is signed ad hoc, not notarized by Apple.
-If you were given a prebuilt copy and macOS blocks it, try to open it once, then go to
-**System Settings → Privacy & Security** and click **Open Anyway**. Only do this for a copy from
-someone you trust.
+This builds the app for your Mac's processor type, copies it to `~/Applications`, registers the
+Finder service and opens XDroid. It replaces any copy already there. To build `build/XDroid.app`
+without installing it, leave out `--install`.
 
 ### Uninstall
 
-Quit XDroid and delete `~/Applications/XDroid.app`. To remove its settings too, run
+Quit XDroid and delete it from the Applications folder you put it in (`~/Applications` if you used the
+build script). To remove its settings too, run
 `defaults delete com.xdroid.app`.
 
 ## Connect a phone
