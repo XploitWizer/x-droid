@@ -134,3 +134,7 @@ Android SDK Platform-Tools and has its own terms. `adb` is not stored in this re
 build script copies it into the app if it finds it on your Mac.
 
 Android is a trademark of Google LLC. XDroid is not affiliated with or endorsed by Google.
+
+---
+
+Built with ❤️ by [XploitWizer](https://xploitwizer.com)
