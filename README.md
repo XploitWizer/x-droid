@@ -8,6 +8,8 @@ IOUSBHost framework. You don't need to install or enable anything on the phone, 
 no extra drivers or libraries. If a phone already has USB debugging authorized, XDroid uses `adb`
 for it instead.
 
+<img src="docs/screenshot.png" width="800" alt="XDroid window with connected devices and places in the sidebar and the folders in a phone's internal storage in the main list">
+
 ## Features
 
 - Finder-style browser with back/forward, a path bar, sorting and optional hidden files
